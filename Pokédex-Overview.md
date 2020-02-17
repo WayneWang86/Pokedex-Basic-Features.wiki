@@ -7,7 +7,7 @@
 
 
 ***
-**This Pokédex will** 
+**This Pokédex web page will fetch data from API provided by UW CSE Department to display images in the Pokédex. Everytime an user select a known Pokémon from the Pokédex, the given Pokémon's information will be requested from API in JSON format and will be displayed on the Pokémon card** 
 ***
 **The initial Page will show a Pokémons card with its name, health point, type icon, weakness icon, description and available moves on the left. A Pokédex container will be displayed on the right. The Pokédex will show the picture of the Pokémons the users own. Unknown Pokémons' pictures will be displayed in shadow until user capture them.**  
 
@@ -25,6 +25,8 @@
 ![Battle View 2](https://github.com/WayneWang86/Pokedex-Basic-Features/blob/master/images/Battle-View2.png)
 
 ***
+**There are three outcomes of the battle: _Win, Lose and Flee_**  
+
 **Example of Winning Battle:**  
  
 ![Battle Won](https://github.com/WayneWang86/Pokedex-Basic-Features/blob/master/images/Battle-Won.png)

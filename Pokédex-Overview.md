@@ -7,14 +7,17 @@
 
 
 ***
-This Pokédex will 
+**This Pokédex will** 
 ***
-### The initial Page will show a Pokémons card with its name, health point, type icon, weakness icon, description and available moves on the left. A Pokédex container will be displayed on the right. The Pokédex will show the picture of the Pokémons the users own. Unknown Pokémons' pictures will be displayed in shadow until user capture them.  
+**The initial Page will show a Pokémons card with its name, health point, type icon, weakness icon, description and available moves on the left. A Pokédex container will be displayed on the right. The Pokédex will show the picture of the Pokémons the users own. Unknown Pokémons' pictures will be displayed in shadow until user capture them.**  
+
+**Example of Initial Page:**  
 
 ![Initial Page](https://github.com/WayneWang86/Pokedex-Basic-Features/blob/master/images/Initial-Page.png)
 
 ***
-### After users select the Pokémon they want, they can click the 'Choose This Pokémon' to go to battle with another random Pokémon. Each If users' Pokémon wins the battle, then the other Pokémon is captured and will be shown in Pokédex.  
+**After users select the Pokémon they want, they can click the 'Choose This Pokémon' to go to battle with another random Pokémon. Each If users' Pokémon wins the battle, then the other Pokémon is captured and will be shown in Pokédex.**  
+ 
 **Example of Battle View:**  
  
 ![Battle View 1](https://github.com/WayneWang86/Pokedex-Basic-Features/blob/master/images/Battle-View.png)  
